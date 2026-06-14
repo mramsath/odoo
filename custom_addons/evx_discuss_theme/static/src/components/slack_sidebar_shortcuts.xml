@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="evx_discuss_theme.SlackSidebarShortcuts">
+        <div class="evx-slack-sidebar-shortcuts mt-auto">
+            <div class="mb-1"><kbd>Ctrl</kbd> + <kbd>K</kbd> Quick switcher</div>
+            <div><kbd>@</kbd> Mention someone</div>
+        </div>
+    </t>
+</templates>

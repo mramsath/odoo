@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="evx_discuss_theme.SlackWorkspaceHeader">
+        <div class="evx-slack-workspace-header d-flex flex-column user-select-none">
+            <span class="evx-slack-workspace-name text-truncate" t-esc="workspaceName"/>
+            <span class="evx-slack-workspace-status">Warehouse team workspace</span>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,325 @@
+@import "variables";
+
+.o-mail-Discuss {
+    border-top: 0 !important;
+    background: $evx-slack-chat-bg;
+}
+
+.o-mail-DiscussSidebar,
+.o-mail-DiscussSidebar-resizablePanelContainer {
+    min-width: 260px;
+    max-width: 360px;
+}
+
+.o-mail-discussSidebarBgColor {
+    background-color: $evx-slack-sidebar-bg !important;
+    color: $evx-slack-sidebar-text;
+}
+
+.o-mail-DiscussSidebar {
+    padding-bottom: 0.5rem;
+
+    .o-mail-DiscussSearch-inputContainer {
+        background: #2c2d30 !important;
+        border-color: transparent !important;
+        border-radius: 0.5rem !important;
+        color: $evx-slack-sidebar-text;
+
+        input {
+            color: $evx-slack-sidebar-text !important;
+
+            &::placeholder {
+                color: $evx-slack-sidebar-muted !important;
+            }
+        }
+
+        .oi-search {
+            color: $evx-slack-sidebar-muted;
+        }
+    }
+
+    .o-mail-DiscussSearch-newMeeting button,
+    .o-mail-DiscussSearch .btn-primary {
+        background: $evx-slack-workspace-accent !important;
+        border-color: $evx-slack-workspace-accent !important;
+        border-radius: 0.5rem !important;
+    }
+}
+
+.evx-slack-workspace-header {
+    background: linear-gradient(180deg, $evx-slack-workspace-accent 0%, darken($evx-slack-workspace-accent, 8%) 100%);
+    border-radius: 0.5rem;
+    color: #fff;
+    margin: 0.75rem 0.75rem 0.5rem;
+    padding: 0.65rem 0.85rem;
+
+    .evx-slack-workspace-name {
+        font-size: 1.05rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+    }
+
+    .evx-slack-workspace-status {
+        font-size: 0.75rem;
+        opacity: 0.85;
+    }
+}
+
+.evx-slack-sidebar-shortcuts {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: $evx-slack-sidebar-muted;
+    font-size: 0.72rem;
+    margin-top: auto;
+    padding: 0.75rem;
+
+    kbd {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 0.25rem;
+        color: $evx-slack-sidebar-text;
+        font-size: 0.68rem;
+        padding: 0.1rem 0.35rem;
+    }
+}
+
+.o-mail-DiscussSidebarCategory {
+    .o-mail-DiscussSidebarCategory-title {
+        color: $evx-slack-sidebar-muted !important;
+        font-size: 0.72rem !important;
+        font-weight: 700 !important;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+    }
+
+    .o-mail-DiscussSidebarCategory-icon {
+        color: $evx-slack-sidebar-muted !important;
+    }
+}
+
+.o-mail-DiscussSidebar-item,
+.o-mail-DiscussSidebarChannel.btn {
+    border-radius: 0.4rem !important;
+    color: $evx-slack-sidebar-text !important;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+    transition: background-color 0.15s ease;
+
+    &:hover {
+        background-color: $evx-slack-sidebar-hover !important;
+        color: #fff !important;
+        outline-color: transparent !important;
+    }
+
+    &.o-active {
+        background-color: $evx-slack-sidebar-active !important;
+        color: #fff !important;
+        outline-color: transparent !important;
+
+        .o-mail-DiscussSidebarChannel-itemName,
+        .o-mail-DiscussSidebarChannel-threadIcon {
+            color: #fff !important;
+            opacity: 1 !important;
+        }
+    }
+
+    &.o-unread .o-mail-DiscussSidebarChannel-itemName {
+        color: #fff !important;
+        font-weight: 700 !important;
+    }
+}
+
+.o-mail-DiscussSidebarChannel-itemName {
+    color: $evx-slack-sidebar-text !important;
+    font-size: 0.92rem;
+}
+
+.o-mail-DiscussSidebar-badge,
+.o-discuss-badge {
+    background-color: $evx-slack-unread-badge !important;
+}
+
+.o-mail-DiscussSidebar-unreadIndicator .fa-circle {
+    color: $evx-slack-unread-badge !important;
+}
+
+.o-mail-DiscussSidebarChannel-subChannel {
+    margin-left: 1.25rem !important;
+}
+
+.o-mail-DiscussContent {
+    background: $evx-slack-chat-bg;
+}
+
+.o-mail-DiscussContent-header {
+    background: $evx-slack-chat-bg !important;
+    border-bottom: 1px solid $evx-slack-header-border !important;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+    min-height: 3.25rem;
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+}
+
+.o-mail-DiscussContent-threadName {
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+}
+
+.evx-slack-channel-hash {
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.o-mail-DiscussContent-core {
+    background: $evx-slack-chat-bg !important;
+}
+
+.evx-slack-empty-state {
+    max-width: 420px;
+    padding: 2rem;
+
+    .evx-slack-empty-icon {
+        font-size: 3rem;
+        line-height: 1;
+    }
+
+    h4 {
+        color: #1d1c1d;
+    }
+}
+
+.o-mail-Thread {
+    padding: 0.5rem 1rem 1rem !important;
+}
+
+.evx-slack-message.o-mail-Message {
+    margin-bottom: 0.15rem;
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+
+    &:hover {
+        background: rgba(29, 28, 29, 0.04);
+        border-radius: 0.35rem;
+    }
+
+    .o-mail-Message-author {
+        color: #1d1c1d;
+        font-size: 0.9rem;
+    }
+
+    .o-mail-Message-date {
+        color: #616061;
+        font-size: 0.72rem;
+    }
+
+    .o-mail-Message-avatar {
+        border-radius: 0.35rem !important;
+    }
+}
+
+.o-mail-Message-bubble {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    &.o-blue {
+        --o-message-bubble-bg: #{$evx-slack-other-message-bg} !important;
+        --o-message-bubble-border-color: #e8e8e8 !important;
+    }
+
+    &.o-green {
+        --o-message-bubble-bg: #{$evx-slack-own-message-bg} !important;
+        --o-message-bubble-border-color: #c8e6f5 !important;
+    }
+
+    &.o-orange {
+        --o-message-bubble-bg: #fff8e6 !important;
+        --o-message-bubble-border-color: #f5d78e !important;
+    }
+}
+
+.o-mail-Message-bubbleTail {
+    display: none !important;
+}
+
+.o-mail-Message-textContent {
+    .o-mail-Message-bubble {
+        border-radius: 0.5rem !important;
+        padding: 0.15rem 0;
+    }
+}
+
+.o-mail-Message-actions {
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.o-mail-Message:hover .o-mail-Message-actions {
+    opacity: 1;
+}
+
+.o-mail-MessageReactions {
+    .o-mail-MessageReaction {
+        background: #f8f8f8;
+        border: 1px solid #e8e8e8;
+        border-radius: 1rem;
+        font-size: 0.82rem;
+        padding: 0.1rem 0.45rem;
+    }
+}
+
+.o-mail-Composer.o-discussApp {
+    background: $evx-slack-chat-bg;
+    border-top: 1px solid $evx-slack-header-border;
+    padding-bottom: 1rem !important;
+    padding-top: 0.75rem !important;
+
+    .o-mail-Composer-inputContainer {
+        background: #fff !important;
+        border: 1px solid $evx-slack-composer-border !important;
+        border-radius: 0.65rem !important;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+        min-height: 44px;
+    }
+
+    .o-mail-Composer-input,
+    .o-mail-Composer-inputStyle {
+        font-size: 0.95rem;
+        min-height: 42px;
+    }
+
+    .o-mail-Composer-actions button {
+        border-radius: 0.4rem;
+
+        &:hover {
+            background: #f0f0f0 !important;
+        }
+    }
+}
+
+.o-mail-DiscussContent-panelContainer {
+    background: $evx-slack-thread-panel-bg !important;
+    border-left: 1px solid $evx-slack-header-border !important;
+    min-width: 360px;
+    width: 360px;
+}
+
+.o-mail-ChatWindow {
+    border-radius: 0.65rem 0.65rem 0 0 !important;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18) !important;
+    overflow: hidden;
+
+    .o-mail-ChatWindow-header {
+        background: $evx-slack-workspace-accent !important;
+        border-bottom: 0 !important;
+        color: #fff;
+
+        .o-mail-ChatWindow-threadName,
+        .btn,
+        i {
+            color: #fff !important;
+        }
+    }
+}
+
+.o-mail-DiscussSearch-inputContainer:hover {
+    background: lighten(#2c2d30, 4%) !important;
+}

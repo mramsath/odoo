@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="mail.DiscussSearch.inputContainer" t-inherit-mode="extension">
+        <xpath expr="//input[@placeholder='Search conversations']" position="attributes">
+            <attribute name="placeholder">Jump to or search...</attribute>
+        </xpath>
+    </t>
+</templates>

@@ -35,3 +35,15 @@ Developers can start with [the developer tutorials](https://www.odoo.com/documen
 
 If you believe you have found a security issue, check our [Responsible Disclosure page](https://www.odoo.com/security-report)
 for details and get in touch with us via email.
+
+
+python3.13 -m venv .venv 
+source .venv/bin/activate
+pip install -U pip wheel 
+pip install -r requirements.txt 
+
+
+./odoo-bin -d odoo19_dev --db_host=127.0.0.1 --db_port=5432 --db_user=odoo --db_password=odoo --addons-path=addons -i base --dev=all
+
+http://localhost:8069/web/database/manager
+

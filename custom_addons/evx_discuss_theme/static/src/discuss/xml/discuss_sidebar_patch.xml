@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="mail.DiscussSidebar" t-inherit-mode="extension">
+        <xpath expr="//DiscussSearch" position="before">
+            <EvxSlackWorkspaceHeader/>
+        </xpath>
+
+        <xpath expr="//div[hasclass('o-mail-DiscussSidebar')]" position="inside">
+            <EvxSlackSidebarShortcuts/>
+        </xpath>
+
+        <xpath expr="//div[hasclass('o-mail-DiscussSidebar')]" position="attributes">
+            <attribute name="class" add="evx-slack-sidebar"/>
+        </xpath>
+    </t>
+</templates>
